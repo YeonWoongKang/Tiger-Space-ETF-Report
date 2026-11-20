@@ -8,6 +8,7 @@ xlsx 파일을 생성해 커밋합니다.
 
 ## 리포트 목록
 
+- [2026-11-20](reports/2026-11-20-tiger-space-etf-weekly.xlsx) — TIGER 미국우주테크(0183J0) 주간 리포트 ([발표 대본](reports/2026-11-20-presentation-script.md)) — 조사 대상 10종목 전체 하락, ETF도 전주 대비 -8.48%
 - [2026-11-13](reports/2026-11-13-tiger-space-etf-weekly.xlsx) — TIGER 미국우주테크(0183J0) 주간 리포트 ([발표 대본](reports/2026-11-13-presentation-script.md)) — 조사 대상 10종목 전체 상승, ETF도 전주 대비 +12.72%
 - [2026-11-06](reports/2026-11-06-tiger-space-etf-weekly.xlsx) — TIGER 미국우주테크(0183J0) 주간 리포트 ([발표 대본](reports/2026-11-06-presentation-script.md)) — 조사 대상 10종목 전체 하락, ETF도 전주 대비 -8.65%
 - [2026-10-30](reports/2026-10-30-tiger-space-etf-weekly.xlsx) — TIGER 미국우주테크(0183J0) 주간 리포트 ([발표 대본](reports/2026-10-30-presentation-script.md)) — ⚠ 공식 상세페이지 접속 차단으로 ETF 자체 시세·AUM 확인 필요
